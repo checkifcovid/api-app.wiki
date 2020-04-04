@@ -2,7 +2,7 @@
 
 This is a set of endpoints that can be used to access the data. Currently, **Survey App** is the only client but access can be extended to third-party apps.
 
-Endpoint URL: https://komyfif1zd.execute-api.us-east-2.amazonaws.com/dev1/reports
+Endpoint URL: https://28geu7g1z5.execute-api.us-east-2.amazonaws.com/dev
 
 ## How to get access
 Reach out to us at #proj-findthecluster to request for an API key
@@ -85,14 +85,14 @@ Steps to follow:
 
 | Method | CRUD |Environment | API Link |
 | :---         |     :---:      | :--- |:--- |
-| POST   | Update/Replace   |DEV| https://komyfif1zd.execute-api.us-east-2.amazonaws.com/dev1/reports  |
+| POST   | Update/Replace   |DEV| https://28geu7g1z5.execute-api.us-east-2.amazonaws.com/dev/survey  |
+| POST   | Update/Replace   |DEV| https://28geu7g1z5.execute-api.us-east-2.amazonaws.com/dev/stats  |
 
 
 
 3. Example curl Call format:
 ```sql
-curl -X POST https://komyfif1zd.execute-api.us-east-2.amazonaws.com/dev1/reports -H 'x-api-key:********' -H "Content-Type: application/json" 
--d '{"report_date": "2020-03-23 16:00:00", "report_source": "survey_app", "gender": "male","age": "29", "postcode": "122017","country": "USA","symptoms": {"fever": "true","cough": "false","runny_nose": "false"},"travel": ["London"]}'
+curl -X POST https://28geu7g1z5.execute-api.us-east-2.amazonaws.com/dev/survey -H 'x-api-key:*******' -H "Content-Type: application/json" -d '{"survey_id": "001","user_id": "12345680","report_date": "2020-03-30 16:00:00", "report_source": "survey_app", "gender": "female","age": "29", "postcode": "122017","country": "INDIA", "country_code" : "INDIA","symptoms": {"fever": "true","cough": "false","runny_nose": "false"},"travel": [{"country":"Italy","travel_start_date":"2020-03-01", "travel_end_date":"2020-03-26"},{"country":"France","travel_start_date":"2020-03-27", "travel_end_date":"2020-03-31"}]}'
 ```
 
 Payload:(Finalize with Survey Team)
