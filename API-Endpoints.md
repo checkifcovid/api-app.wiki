@@ -38,7 +38,10 @@ Use this endpoint to submit self-reported symptoms.
 **Response**
 ```
 {
-  status: 200
+  statusCode: 200,
+  user_id: xxxx,
+  survey_id: yyyy,
+  msg: 'Form Submitted'
 }
 ```
 
@@ -73,8 +76,10 @@ Get the probability of a COVID-19 positive given some parameters.
 **Response**
 ```
 {
-  status: 'positive',
-  result: 0.8
+  statusCode: 200,
+  Diagnose: 'Positive',
+  probability: 0.8,
+  msg: 'Probability Calculated'
 }
 ```
 ---
