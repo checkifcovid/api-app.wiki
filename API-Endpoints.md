@@ -94,26 +94,3 @@ Steps to follow:
 ```sql
 curl -X POST https://28geu7g1z5.execute-api.us-east-2.amazonaws.com/dev/survey -H 'x-api-key:*******' -H "Content-Type: application/json" -d '{"survey_id": "001","user_id": "12345680","report_date": "2020-03-30 16:00:00", "report_source": "survey_app", "gender": "female","age": "29", "postcode": "122017","country": "INDIA", "country_code" : "INDIA","symptoms": {"fever": "true","cough": "false","runny_nose": "false"},"travel": [{"country":"Italy","travel_start_date":"2020-03-01", "travel_end_date":"2020-03-26"},{"country":"France","travel_start_date":"2020-03-27", "travel_end_date":"2020-03-31"}]}'
 ```
-
-Payload:(Finalize with Survey Team)
-
-```js
-
-{"report_date": "2020-03-27 12:00:00",
- "report_source": "survey_app",
- "gender": "Female",
- "age": "54",
- "postcode": "07093",
- "country": "USA",
- "symptoms": {
- "fever": "False",
- "cough": "True",
- "runny_nose": "false"},
-  "travel": ["Italy","France"]
-}
-```
-
-Response text (WIP): 
-```
-Status code 200
-```
