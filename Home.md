@@ -1,5 +1,7 @@
 Welcome to the api-app wiki!
 
+This page will contain all the information related to the API service, its various components and the overall data processing architecture
+
 ### Links to Important Pages:
 
 [API Endpoints](https://github.com/findthecluster/api-app/wiki/API-Endpoints)
